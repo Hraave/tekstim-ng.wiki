@@ -4,4 +4,4 @@ Projekti idee: Luua tekstipõhine seiklus mäng, kus pead koguma võimalikult pa
 
 Liikmed: Kristjan ja Harald Raave
 
-Verstapost: Seni tehtud mõned classid. Järgmiseks plaaniks on programm tööle saada ja seda katsetada. Kõik läheb hästi.
+Verstapost: Seni tehtud mõned classid. Järgmiseks plaaniks on programm tööle saada ja seda katsetada. Kõik läheb hästi ja plaanipäraselt.
