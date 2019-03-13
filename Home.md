@@ -1,10 +1,10 @@
-Tere tulemast meie mängu wikisse!
+**Tere tulemast meie mängu wikisse!**
 
-**Projekti teema:**
-Luua tekstipõhine seiklus mäng, kus pead koguma võimalikult palju punkte.
+Projekti teema:
+_Luua tekstipõhine seiklus mäng, kus pead koguma võimalikult palju punkte._
 
-**Liikmed:**
-Kristjan Korela ja Harald Raave
+Liikmed:
+_Kristjan Korela ja Harald Raave_
 ***
 **1. Verstapost:** Seni tehtud mõned classid. Järgmiseks plaaniks on valmis teha programm baas ja see tööle saada ning seda katsetada. Kõik läheb hästi ja plaanipäraselt.
 
