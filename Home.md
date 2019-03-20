@@ -9,3 +9,5 @@ _Kristjan Korela ja Harald Raave_
 **1. Verstapost:** Seni tehtud mõned classid. Järgmiseks plaaniks on valmis teha programmi baas ja see tööle saada ning seda katsetada. Kõik läheb hästi ja plaanipäraselt.
 
 **2. Verstapost:** Mängu baas on valmis. Järgmine eesmärk on GUI lisamine. Kõik läheb hästi ja plaanipäraselt.
+
+**3. Verstapost:** Mängu baasi sai palju uuendusi tehtud ja veel tegime ära algse GUI, nüüd oleks vaja lisada mängu sisu (story) ja veel arendada baasi, et mäng oleks võimalikult mitmekesine. Ehk siis Meie järgmine eesmärk on lisada veel erinevaid kolle ja loomi kelle vastu saad võidelda ning erinevaid koopaid (dungeonid). Kõik on seni hästi, ei ole millegi kohta kurta. Peaaegu on valmis ka mängumuusika. Projekt on suhteliselt suur ja loodetavasti suudame selle lõpuni viia plaanipäraselt.
