@@ -14,3 +14,5 @@ _Kristjan Korela ja Harald Raave_
 
 **4. Verstapost:** Mängu sai lisatud inventuur (inventory) kust mängija saab kasutada olemasolevaid esemeid ja mängu algusesse attribuudid kuhu saad panna punkte, analoogne asi on olemas Fallout-i mängu seerias. Kaks muusikapala sai valmis, kuid jäi mängu lisamata. 27.03.2019 kella poole 7 paiku läks väga suur osa andmeid kaotsi.
 Plaanis on teha kaotatud tasa, lisada veel üks muusikapala, lisada veel uusi kolle, sündmusi, võib-olla relvi ja muud sellist. 
+
+**5. Verstapost:** Mäng sai katsetamisvalmis, kuigi mängus on veel palju vigu siis nüüd saab seda mängida ja katsetada. Nüüd tuleb veel suuremad vead ära parandada, mängu disainida ilusamaks luua ja panna paika muusika (ikka veel). Juurde võiks panna erinevaid kolle ja sündmusi, et oleks huvitavam mängida. Projekt on suure mahuga, aga praegu on ilusti läinud.
