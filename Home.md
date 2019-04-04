@@ -1,7 +1,7 @@
 **Tere tulemast meie mängu wikisse!**
 
 Projekti teema:
-_Luua tekstipõhine seiklus mäng, kus pead koguma võimalikult palju punkte._
+_Luua seiklusmäng, kus saad kakelda erinevate kollidega, avastada maailma, koguda asju._
 
 Liikmed:
 _Kristjan Korela ja Harald Raave_
