@@ -16,3 +16,6 @@ _Kristjan Korela ja Harald Raave_
 Plaanis on teha kaotatud tasa, lisada veel üks muusikapala, lisada veel uusi kolle, sündmusi, võib-olla relvi ja muud sellist. 
 
 **5. Verstapost:** Mäng sai katsetamisvalmis, kuigi mängus on veel palju vigu siis nüüd saab seda mängida ja katsetada. Nüüd tuleb veel suuremad vead ära parandada, mängu disainida ilusamaks luua ja panna paika muusika (ikka veel). Juurde võiks panna erinevaid kolle ja sündmusi, et oleks huvitavam mängida. Projekt on suure mahuga, aga praegu on ilusti läinud.
+***
+**KOKKUVÕTE:**
+Mäng on mängitav, mängus on erinevad kollid, bossid ja muud juhuslikud asjad. Kristjan Korela oli põhiprogrammeerija ja mängu idee arendaja. Harald Raave pani projektile algse idee, kes samuti oli mängu idee arendaja. Osa mängu muusikast ja graafikast on tehtud Haraldi poolt. Harald Raave oli veel mängu katsetaja ja wiki lehekülje haldaja. Kuna koodi osa on väga suur siis Kristjan piirdus enamjaolt koodi kirjutamisega. Projekt oli üpriski mahukas ja alguses võib-olla ei osanud arvata, et kas suudame valmis saada ilusti, siis tegelikult läks ikkagi hästi ja jõudsime ka ilusti. Mängu saaks kõvasti uuendada ja veel paremaks muuta, kuid see nõuaks veel rohkem aega.
